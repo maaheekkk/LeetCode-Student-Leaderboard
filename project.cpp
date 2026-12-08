@@ -1,10 +1,4 @@
-#include <iostream>
-#include <vector>
-#include <string>
-#include <algorithm>
-#include <queue>
-#include <iomanip>
-#include <limits>
+#include <bits/stdc++.h>
 using namespace std;
 
 struct Student {
